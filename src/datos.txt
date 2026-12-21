@@ -1,0 +1,2 @@
+Archivo creado para practicar Git y GitHub.
+Segunda actividad de control de versiones.
